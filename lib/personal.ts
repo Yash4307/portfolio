@@ -2,11 +2,11 @@ export const personal = {
   name: "Yash Gawade",
   role: "ML & AI Developer",
   location: "Pune, India",
-  email: "gawadeyash017@gmail.com",
+  email: "gawadeyash016@gmail.com",
   github: "https://github.com/Yash4307",
   linkedin: "https://linkedin.com/in/yash-gawade-98a94a26b/",
   discord: "yash_4306",
-  resume: "https://drive.google.com/file/d/1RyFmKAjsIrE5kCo_tdlQNPiwhTpKDDwr/preview?usp=drive_link",
+  resume: "https://drive.google.com/file/d/1SPLT_tfnkX6F9fWqk6yNX-b5SJbgUcuN/preview",
 
   tagline: "Building intelligent systems that actually work.",
   bio: "Python developer working at the intersection of machine learning, data science, and AI security. I build LLM-powered tools that are both capable and defensible — understanding not just how to use AI, but how it can be exploited and how to stop that.",
@@ -96,7 +96,7 @@ export const hackathons = [
     result: "Completed",
     type: "Solo",
     skills: ["Problem Solving", "Time Management", "Prompt Engineering"],
-    liveUrl: "",
+    liveUrl: "https://fitness-guide-ai--gawadeyash016.replit.app/",
     githubUrl: "",
   },
 ];

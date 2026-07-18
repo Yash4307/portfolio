@@ -46,6 +46,27 @@ export const projects: Project[] = [
     platform: "HuggingFace Spaces",
   },
   {
+  id: "cloudvault",
+  title: "CloudVault",
+  shortDesc:
+    "Production-ready cloud storage platform inspired by Google Drive and Dropbox, featuring secure authentication, file management, sharing, dashboard analytics, and a modern SaaS-inspired interface.",
+  longDesc: [
+    "Built an end-to-end full-stack application using React, Vite, Tailwind CSS, FastAPI, SQLAlchemy, PostgreSQL (Supabase), and Supabase Object Storage with a scalable client-server architecture.",
+    "Implemented JWT-based authentication, protected routes, profile management, secure REST APIs, and user-isolated file and folder access.",
+    "Developed comprehensive file management features including drag-and-drop uploads, multi-file uploads, nested folders, file previews, search, sorting, restore, trash, and public file sharing.",
+    "Designed an interactive dashboard with storage analytics, activity feed, recent files, responsive layouts, dark/light themes, and smooth Framer Motion animations.",
+    "Integrated Supabase PostgreSQL and Object Storage for secure cloud storage, with production deployment using Render for the FastAPI backend and Vercel for the React frontend.",
+    "Configured production-ready deployment with environment-based configuration, CORS handling, JWT security, and responsive cross-device support.",
+  ],
+  tags: [
+    "React","Vite","Tailwind CSS","FastAPI","Python","SQLAlchemy","PostgreSQL","Supabase","JWT","Framer Motion"
+  ],
+  status: "live",
+  liveUrl: "https://cloudvault18.vercel.app",
+  githubUrl: "https://github.com/Yash4307/CloudVault",
+  platform: "Vercel",
+ },
+  {
   id: "movierater",
   title: "MovieRater",
   shortDesc:
