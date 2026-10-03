@@ -96,7 +96,7 @@ export const hackathons = [
     result: "Completed",
     type: "Solo",
     skills: ["Problem Solving", "Time Management", "Prompt Engineering"],
-    liveUrl: "https://fitness-guide-ai--gawadeyash016.replit.app/",
+    liveUrl: "https://fitmate-ai.onrender.com",
     githubUrl: "",
   },
 ];
