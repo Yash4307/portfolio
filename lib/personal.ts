@@ -1,15 +1,16 @@
 export const personal = {
   name: "Yash Gawade",
-  role: "ML & AI Developer",
+  role: "Software Developer",
   location: "Pune, India",
   email: "gawadeyash016@gmail.com",
   github: "https://github.com/Yash4307",
+  x: "https://x.com/Yash_4306",
+  awsBuilder: "https://builder.aws.com/community/@yash4306",
   linkedin: "https://linkedin.com/in/yash-gawade-98a94a26b/",
-  discord: "yash_4306",
   resume: "https://drive.google.com/file/d/1aLMJ5srxILIu1jH67NcWcoiJZjnfnY8J/preview",
 
-  tagline: "Building intelligent systems that actually work.",
-  bio: "Python developer working at the intersection of machine learning, data science, and AI security. I build LLM-powered tools that are both capable and defensible — understanding not just how to use AI, but how it can be exploited and how to stop that.",
+  tagline: "I build full-stack web applications with React, Python, and SQL.",
+  bio: "Based in Pune, I build web applications and have a particular interest in backend systems and applied AI.",
 
   skills: [
     "Python", "Machine Learning", "Data Science", "Data Analysis",
@@ -54,20 +55,36 @@ export const certifications = [
 ];
 
 export const techStack = [
-  { name: "Python",           category: "Language",        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" },
-  { name: "JavaScript",       category: "Language",        icon: "devicon-javascript-plain colored" },
-  { name: "HTML5",            category: "Markup",          icon: "devicon-html5-plain colored" },
-  { name: "CSS3",             category: "Styling",         icon: "devicon-css3-plain colored" },
-  { name: "MySQL",            category: "Database",        icon: "devicon-mysql-plain colored" },
-  { name: "PostgreSQL",       category: "Database",        icon: "devicon-postgresql-plain colored" },
-  { name: "Git",              category: "Version Control", icon: "devicon-git-plain colored" },
-  { name: "GitHub",           category: "Hosting",         icon: "devicon-github-original" },
-  { name: "Flask",            category: "Framework",       icon: "devicon-flask-original" },
-  { name: "Gemini",           category: "AI Tool",         icon: "https://cdn.simpleicons.org/googlegemini/8e75ec" }, 
-  { name: "Claude",           category: "AI Tool",         icon: "https://cdn.simpleicons.org/anthropic/d97706" }, 
-  { name: "Google AI Studio", category: "AI API",          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" },
-  { name: "ChatGPT",          category: "AI Tool",         icon: "https://api.iconify.design/logos:openai.svg" }, 
-  { name: "Groq API",         category: "AI API",          icon: "/icons/groq_logo.png" },
+  { group: "Languages & markup", tools: [
+    ["Python", "python"], ["JavaScript", "javascript"], ["TypeScript", "typescript"],
+    ["HTML5", "html-5"], ["CSS3", "css-3"],
+  ] },
+  { group: "Databases", tools: [["MySQL", "mysql-icon"], ["PostgreSQL", "postgresql"]] },
+  { group: "Frameworks & tools", tools: [
+    ["React", "react"], ["Next.js", "nextjs-icon"], ["Flask", "flask"], ["FastAPI", "fastapi"],
+    ["Git", "git-icon"], ["GitHub", "github-icon"],
+  ] },
+  { group: "AI tools & APIs", tools: [
+    ["Gemini", "google-gemini-icon"], ["Claude", "claude-icon"], ["Google AI Studio", "aistudio"],
+    ["ChatGPT", "openai-icon"], ["Groq API", "groq"],
+  ] },
+  { group: "Currently learning", tools: [["Ubuntu 22.04 LTS", "ubuntu"], ["AWS", "aws"]] },
+] as const;
+
+export const internship = {
+  role: "Software Developer Intern",
+  company: "Trident Web Infoservice Pvt. Ltd.",
+  dates: "Jan – May 2026",
+  location: "Pune, India",
+  highlights: [
+    "Built the teacher dashboard for a learning management system, including classroom management and assignments.",
+    "Developed an exam module supporting over 500 multiple-choice questions, with instant grading for objective tests.",
+  ],
+};
+
+export const education = [
+  { degree: "M.Sc. in Computer Applications", institution: "Modern College, Pune", dates: "2024–2026", gpa: "9.43" },
+  { degree: "B.Sc. in Computer Science", institution: "Nowrosjee Wadia College, Pune", dates: "2021–2024", gpa: "6.94" },
 ];
 
 export const hackathons = [

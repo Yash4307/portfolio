@@ -1,16 +1,21 @@
 import { personal } from "@/lib/personal";
 
 export default function Footer() {
-  return (
-    <footer className="relative z-10 border-t border-[#1e2a36] mt-24">
-      <div className="max-w-5xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <p className="text-[11px] text-dim tracking-widest uppercase">
-          © {new Date().getFullYear()} {personal.name}
-        </p>
-        <p className="text-[11px] text-dim tracking-widest uppercase">
-          built with next.js · deployed on vercel · no prompts injected
-        </p>
+  return <footer>
+    <section id="contact" className="contact">
+      <div className="shell contact-inner">
+        <div><p className="label">Contact</p><h2>Let’s work together.</h2>
+          {personal.openToWork && <p>I’m open to software development opportunities.</p>}
+        </div>
+        <a className="button" href={`mailto:${personal.email}`}>Email me <span aria-hidden="true">↗</span></a>
       </div>
-    </footer>
-  );
+    </section>
+    <div className="shell footer-row">
+      <small>© {new Date().getFullYear()} {personal.name}</small>
+      <div className="links">
+        <a href={personal.github}>GitHub ↗</a><a href={personal.linkedin}>LinkedIn ↗</a>
+        <a href={personal.x}>X ↗</a><a href={personal.awsBuilder}>AWS Builder Center ↗</a>
+      </div>
+    </div>
+  </footer>;
 }
