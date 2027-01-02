@@ -7,7 +7,7 @@ export const personal = {
   x: "https://x.com/Yash_4306",
   awsBuilder: "https://builder.aws.com/community/@yash4306",
   linkedin: "https://linkedin.com/in/yash-gawade-98a94a26b/",
-  resume: "https://drive.google.com/file/d/1aLMJ5srxILIu1jH67NcWcoiJZjnfnY8J/preview",
+  resume: "https://drive.google.com/file/d/1IOwBdMqIjRWzbOnOlq8k69vTtT_F8cj3/view?usp=drive_link",
 
   tagline: "I build full-stack web applications with React, Python, and SQL.",
   bio: "Based in Pune, I build web applications and have a particular interest in backend systems and applied AI.",
@@ -57,7 +57,7 @@ export const certifications = [
 export const techStack = [
   { group: "Languages & markup", tools: [
     ["Python", "python"], ["JavaScript", "javascript"], ["TypeScript", "typescript"],
-    ["HTML5", "html-5"], ["CSS3", "css-3"],
+    ["PHP", "php"], ["HTML5", "html-5"], ["CSS3", "css-3"],
   ] },
   { group: "Databases", tools: [["MySQL", "mysql-icon"], ["PostgreSQL", "postgresql"]] },
   { group: "Frameworks & tools", tools: [
@@ -74,12 +74,17 @@ export const techStack = [
 export const internship = {
   role: "Software Developer Intern",
   company: "Trident Web Infoservice Pvt. Ltd.",
-  dates: "Jan – May 2026",
+  dates: "Jan 2026 – May 2026",
   location: "Pune, India",
   highlights: [
-    "Built the teacher dashboard for a learning management system, including classroom management and assignments.",
-    "Developed an exam module supporting over 500 multiple-choice questions, with instant grading for objective tests.",
+    "Built the Teacher Dashboard end-to-end, implementing classroom management, assignment handling, and role-specific workflows with attention to user experience and requirements.",
+    "Developed an MCQ examination module supporting 500+ questions, including automated evaluation for objective tests and workflows for manual assessment.",
+    "Implemented anti-cheating controls such as tab-switch detection, copy-paste restrictions, and developer-tools blocking to support exam integrity.",
+    "Built a teacher–student notification system and tested features incrementally, debugging issues as they surfaced during development.",
   ],
+  stack: ["PHP", "MySQL", "JavaScript", "HTML", "CSS"],
+  demo: "https://campuslms.whf.bz/",
+  github: "https://github.com/Yash4307/Learning-Management-System",
 };
 
 export const education = [

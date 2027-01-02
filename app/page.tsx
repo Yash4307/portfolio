@@ -25,6 +25,11 @@ export default function Home() {
         <p className="label">{internship.dates} · {internship.location}</p>
         <h3>{internship.role}</h3><p>{internship.company}</p>
         <ul>{internship.highlights.map(item => <li key={item}>{item}</li>)}</ul>
+        <p className="skill-line">{internship.stack.join(" · ")}</p>
+        <div className="links">
+          <a href={internship.demo}>LMS demo ↗</a>
+          <a href={internship.github}>LMS source on GitHub ↗</a>
+        </div>
       </article>
     </section>
     <TechStack />

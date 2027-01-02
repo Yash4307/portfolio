@@ -64,7 +64,7 @@ export const projects: Project[] = [
     id: "safeprompt",
     title: "SafePrompt Scanner",
     category: "AI security",
-    preview: { src: "/projects/safeprompt.webp", alt: "SafePrompt Scanner with its prompt analysis form" },
+    preview: { src: "/projects/safeprompt-current.webp", alt: "SafePrompt Scanner showing text, webpage URL, and file upload inputs beside statistics and scan history" },
     contribution: "I built the Flask scanner and connected its risk checks to the summarization workflow.",
     shortDesc:
       "Detects prompt injection attacks in user input and webpages before they reach LLMs — with multi-layered defense and safe summarization.",
